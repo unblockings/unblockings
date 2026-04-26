@@ -3,7 +3,7 @@
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -17,17 +17,17 @@
 
 ---
 
-## 🚀 Projects
+## Projects
 
 ### Solo Central
 a unblocked proxy and gaming site designed to bypass school censorship.
 
-- 🌐 Website: [solocentral.org](https://solocentral.org)
-- 💻 GitHub: [github.com/unblockings/solocentral](https://github.com/unblockings/solocentral)
+- Website: [solocentral.org](https://solocentral.org)
+- GitHub: [github.com/unblockings/solocentral](https://github.com/unblockings/solocentral)
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=unblockings&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
@@ -36,9 +36,9 @@ a unblocked proxy and gaming site designed to bypass school censorship.
 
 ---
 
-## ☕ Support Me
+## Support Me
 
-If you like what I build, consider supporting me!
+if you like what I make, consider supporting me! :D
 
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/mikeeaston70)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/unblocked)
