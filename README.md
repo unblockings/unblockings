@@ -30,8 +30,8 @@ a unblocked proxy and gaming site designed to bypass school censorship.
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=unblockings&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=unblockings&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=wizardsolo&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wizardsolo&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
 </p>
 
 ---
