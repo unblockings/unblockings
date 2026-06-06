@@ -1,6 +1,5 @@
 # heya, i'm qatual.
-> Founder & CEO of **Bromine Network**
-
+> 14yo
 ---
 
 ## Tech Stack
@@ -23,7 +22,7 @@
 a unblocked proxy and gaming site designed to bypass school censorship.
 
 - Website: [solocentral.org](https://solocentral.org)
-- GitHub: [github.com/unblockings/solocentral](https://github.com/unblockings/solocentral)
+- GitHub: [github.com/Solo-Central/v7](https://github.com/Solo-Central/v7)
 
 ---
 
